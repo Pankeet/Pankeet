@@ -8,12 +8,11 @@ A dedicated Software Engineer and Web Developer with a strong inclination toward
 
 ### About Me
 
--  Currently strengthening my expertise in **Advanced Algorithms** and **Core Data Structures**  
--  Exploring **Turborepos** and expanding my proficiency in **DevOps practices**  
+- Currently Preparing for GATE !
+- Exploring: Monorepo architecture with Turborepo and modern DevOps practices
 -  Reach me at: **pankeet04@gmail.com**  
-- 📄 View my **Resume**:  
-  👉 https://drive.google.com/file/d/1lJyqvi0r7XghUK_EaUsE2p54NZCPV2u1/view?usp=sharing
--  Fun fact: I consistently work on transforming my weaknesses into strengths  
+- 📄 View my **Resume**:
+- 👉 https://drive.google.com/file/d/1lJyqvi0r7XghUK_EaUsE2p54NZCPV2u1/view?usp=sharing  
 
 ---
 
